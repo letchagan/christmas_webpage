@@ -108,7 +108,7 @@
             const wishInput = document.getElementById('wishInput');
             const wishesDiv = document.getElementById('wishes');
             if (wishInput.value.trim() !== '') {
-                wishesDiv.innerHTML = `Your wish: "${wishInput.value}" has been sent to Santa!`;
+                wishesDiv.textContent = `Your wish: "${wishInput.value}" has been sent to Santa!`;
                 wishInput.value = '';
             }
         });
